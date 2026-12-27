@@ -2,7 +2,7 @@
 
 This directory contains Miguel Mendi Murillo's solution to the [course assignment](https://github.com/jbermejovega/Quantum-AI-for-Queens/blob/main/tutorials/TUTORIAL_2026_2027/Quimb_DMRG_MPS_TFIM.ipynb#homework). The experiment compares three fields on an open 12-spin Ising chain, checks the DMRG results against a sparse numerical reference, and compares an observable-based kernel with a Gaussian kernel on the input fields.
 
-- [Executable notebook](transverse_field_ising_dmrg_and_kernels.ipynb) and [scientific report in English](transverse_field_ising_report.pdf)
+- [Executable notebook](transverse_field_ising_dmrg_and_kernels.ipynb) and [report](transverse_field_ising_report.pdf)
 
 ## Reproduce the experiment
 
